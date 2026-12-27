@@ -12,15 +12,14 @@
 
 ![Atardecer sobre un lago, bosque y montañas, generado por el motor](media/atardecer.jpg)
 
-[Descargar](#descargar-y-probar) · [Capturas](#capturas) · [Vídeos](#vídeos) · [Qué hace](#qué-hace) · [Tecnología](#tecnología) · [English](#english-summary)
+[Descargar](#descargar-y-probar) · [Lo nuevo](#lo-nuevo-en-la-v02817) · [Capturas](#capturas) · [Vídeos](#vídeos) · [Qué hace](#qué-hace) · [Tecnología](#tecnología) · [English](#english-summary)
 
 </div>
 
-> [!IMPORTANT]
-> **La versión que se descarga aquí no es la más reciente.** Es la **v0.28.16**, publicada el
-> 6 de diciembre de 2026. El desarrollo sigue en un repositorio privado y el motor ya tiene
-> cambios notables que todavía no están en este paquete: ver
-> [Lo que viene](#lo-que-viene-en-la-próxima-versión).
+> [!NOTE]
+> **Última versión: la v0.28.17**, publicada el 26 de diciembre de 2026. Trae parkour, mando,
+> el editor también en inglés y escenas bastante más rápidas: ver
+> [Lo nuevo](#lo-nuevo-en-la-v02817).
 
 ## Qué es
 
@@ -37,7 +36,7 @@ compilado, capturas, vídeos y un ejemplo de scripts. El código fuente del moto
 memoria.
 
 1. Entra en **[la última versión](https://github.com/Dainoco10/teseo-engine-descargas/releases/latest)**
-   y, en *Assets*, descarga **`TeseoEngine-0.28.16-windows.zip`** (unos 14 MB).
+   y, en *Assets*, descarga **`TeseoEngine-0.28.17-windows.zip`** (unos 14 MB).
    Los archivos *Source code* que GitHub añade solos no son el programa.
 2. Clic derecho sobre el `.zip` › **Extraer todo**. No lo abras desde dentro del `.zip`.
 3. Abre la carpeta **Teseo Engine** y haz doble clic en **`Teseo Engine.exe`**.
@@ -53,13 +52,13 @@ memoria.
 En PowerShell, dentro de la carpeta donde descargaste el archivo:
 
 ```powershell
-Get-FileHash .\TeseoEngine-0.28.16-windows.zip -Algorithm SHA256
+Get-FileHash .\TeseoEngine-0.28.17-windows.zip -Algorithm SHA256
 ```
 
 Debe dar:
 
 ```text
-096728cdc1cd858c07baf0241abab6e81493cb753289e8dae37653aaf78d30f1
+0913927ae8682d0c41edf073b10780c9e851dc33eb5ee76508e3d81f305b63d5
 ```
 
 </details>
@@ -78,9 +77,28 @@ Debe dar:
 | `Shift` | Correr |
 | `Espacio` | Saltar |
 | `Esc` | Soltar el ratón |
+| `F2` | Cambiar las teclas y los botones |
+
+También se puede jugar con **mando** (Xbox, PlayStation, Switch Pro y otros): conéctalo y úsalo.
 
 Para ver el terreno natural, en el panel **Mundo** cambia *terreno* de **Plano** a **Natural** y
 prueba a mover la *hora* y el *clima*.
+
+## Lo nuevo en la v0.28.17
+
+- **Trepar y parkour**: el personaje pasa vallas, salta obstáculos y sube a ellos; se agarra de lo
+  alto de una pared, se cuelga de bordes y de plataformas que flotan, y sube. Las manos caen en el
+  borde y las piernas no atraviesan la pared.
+- **Mando y teclas a tu gusto**: se juega con mando sin tocar el juego, y cada jugador cambia sus
+  teclas y botones con `F2`, también en los juegos exportados.
+- **En español y en inglés**: se cambia al momento, sin reiniciar.
+- **No se pierde lo que no guardaste**: el motor pregunta al cerrar, hace copias de seguridad y
+  ofrece recuperarlas. Un fallo de la tarjeta gráfica ya no lo cierra.
+- **Más rápido**: con muchas lámparas, con miles de copias, detrás de los menús y al romper cosas.
+- **Nieve mejorada**: se acumula sobre lo más alto y no atraviesa pisos ni techos.
+- **Mejor diagnóstico**: avisos de tirones y registro de fallos que se conserva entre sesiones.
+
+La lista completa está en la [página de la versión](https://github.com/Dainoco10/teseo-engine-descargas/releases/tag/v0.28.17).
 
 ## Capturas
 
@@ -114,15 +132,16 @@ gráfica, con un recorrido automático: muestran el aspecto, no el rendimiento.<
 
 | Área | Funciones |
 |---|---|
-| **Gráficos** | Iluminación HDR con atmósfera física, materiales PBR, sombras del sol en cascadas, luces con sombra, oclusión ambiental, bloom, rayos de sol, reflejos, tonemapping ACES, antialiasing MSAA y AMD FSR 1 |
+| **Gráficos** | Iluminación HDR con atmósfera física, materiales PBR, sombras del sol en cascadas, lámparas y focos, bloom, rayos de sol, reflejos, tonemapping ACES, antialiasing MSAA y AMD FSR 1 |
 | **Mundo abierto** | Terreno por bloques que se cargan en segundo plano, brochas para esculpir y pintar, bosques y pasto con viento, niveles de detalle automáticos |
 | **Agua y clima** | Mar, lagos y ríos con corriente; lluvia que moja, nieve que se acumula, tormentas, nubes y ciclo de día y noche |
 | **Física** | Cuerpos que chocan, caen y flotan; destrucción de objetos en pedazos de Voronoi, con estructuras que se derrumban |
-| **Personajes** | Animación por esqueleto en GPU, animador por estados, adaptación de animaciones entre esqueletos distintos y pies que se apoyan en el suelo (IK) |
+| **Personajes** | Animación por esqueleto en GPU, animador por estados, adaptación de animaciones entre esqueletos distintos, pies que se apoyan en el suelo (IK), trepar y parkour |
 | **Vehículos** | Autos, motos, barcos, aviones y helicópteros |
+| **Controles** | Teclado, ratón y mando; cada jugador cambia las teclas y los botones a su gusto |
 | **IA** | Animales y personajes con comportamientos propios y búsqueda de rutas (A*) |
 | **Sonido** | Audio 3D con paredes que apagan el sonido, eco del lugar y efecto Doppler |
-| **Editor** | Jerarquía, inspector, prefabs, varias escenas, deshacer y rehacer, diseñador de interfaces, editor de Lua y consola de errores |
+| **Editor** | Jerarquía, inspector, prefabs, varias escenas, deshacer y rehacer, diseñador de interfaces, editor de Lua y consola de errores; en español y en inglés |
 | **Importar** | FBX, OBJ, glTF/GLB y paquetes `.unitypackage` y `.zip` |
 | **Exportar** | El juego como aplicación independiente, sin el editor |
 
@@ -145,23 +164,13 @@ están los dos scripts de ese juego.
 
 | Parte | Con qué está hecho |
 |---|---|
-| Lenguaje | Rust (unas 100 000 líneas, pruebas incluidas) |
+| Lenguaje | Rust (unas 115 000 líneas, pruebas incluidas) |
 | Gráficos | wgpu y shaders propios en WGSL (DirectX 12 y Vulkan en Windows, Metal en macOS, Vulkan en Linux) |
 | Física | rapier3d, con vehículos, vuelo, flotación y destrucción propios |
 | Scripts | Lua 5.4 (mlua) |
 | Interfaz del editor | egui |
 | Sonido | kira |
 | Integración continua | GitHub Actions: compila, pasa las pruebas y publica aquí el paquete de Windows |
-
-## Lo que viene en la próxima versión
-
-Ya está en desarrollo y **no** se incluye en la descarga actual:
-
-- **Trepar y parkour**: saltar obstáculos, subir bordes, colgarse de cornisas y trepar.
-- **Manos y piernas con IK**: se ajustan al borde real sin atravesar la pared.
-- **Rendimiento**: escenas con miles de copias mucho más rápidas y destrucción sin tirones.
-- **Nieve mejorada**: se acumula sobre lo más alto y no atraviesa pisos ni techos.
-- **Mejor diagnóstico**: avisos de tirones y registro de fallos que se conserva entre sesiones.
 
 ## Estado del proyecto
 
@@ -175,7 +184,8 @@ con lo que hacías, lo que pasó y tu tarjeta gráfica.
 **Teseo Engine** is a 3D game engine with a visual editor, written in **Rust** on top of **wgpu**.
 It features HDR/PBR rendering, open-world terrain streaming, water and dynamic weather, physics
 and destruction, skeletal animation with IK, vehicles, AI, 3D audio, Lua 5.4 scripting with live
-reload, and standalone game export. The editor interface is in Spanish.
+reload, gamepad support, and standalone game export. The editor is available in English and
+Spanish; it starts in your system language.
 
 **To try it (Windows 10/11, 64-bit):** download the `.zip` from the
 [latest release](https://github.com/Dainoco10/teseo-engine-descargas/releases/latest), extract it
@@ -183,7 +193,8 @@ and run `Teseo Engine.exe`. The build is unsigned, so SmartScreen may require
 *More info › Run anyway*; if `VCRUNTIME140.dll` is missing, install the
 [Microsoft Visual C++ x64 redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-**The public build (v0.28.16) is a few weeks behind**: the engine has changed noticeably since then. The source code is private.
+**Latest version: v0.28.17** (December 26, 2026), with climbing and parkour, gamepad support, an
+English interface, automatic backups and faster scenes. The source code is private.
 
 ## Licencia
 
