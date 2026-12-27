@@ -17,9 +17,8 @@
 </div>
 
 > [!NOTE]
-> **Última versión: la v0.28.17**, publicada el 26 de diciembre de 2026. Trae parkour, mando,
-> el editor también en inglés y escenas bastante más rápidas: ver
-> [Lo nuevo](#lo-nuevo-en-la-v02817).
+> **Última versión: la v0.28.17**, publicada el 26 de diciembre de 2026.
+> [Todo lo que trae](https://github.com/Dainoco10/teseo-engine-descargas/releases/tag/v0.28.17)
 
 ## Qué es
 
@@ -193,8 +192,8 @@ and run `Teseo Engine.exe`. The build is unsigned, so SmartScreen may require
 *More info › Run anyway*; if `VCRUNTIME140.dll` is missing, install the
 [Microsoft Visual C++ x64 redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-**Latest version: v0.28.17** (December 26, 2026), with climbing and parkour, gamepad support, an
-English interface, automatic backups and faster scenes. The source code is private.
+**Latest version: v0.28.17** (December 26, 2026). Recent additions: climbing and parkour, gamepad
+support, an English interface, automatic backups and faster scenes. The source code is private.
 
 ## Licencia
 
